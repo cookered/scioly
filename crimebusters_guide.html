@@ -6,8 +6,6 @@
   
   <title>ChatGPT Crime Busters Study Guide</title>
   <style>
-  @import url("https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.9.0-alpha2/katex.min.css");
-
   body {
     font-family: Georgia, Cambria, serif;
     font-size: 14px;
@@ -88,6 +86,7 @@
     overflow-x: auto;
     overflow-y: hidden;
   }
+  @import url("https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css");
 </style>
 </head>
 <body id="preview">
@@ -2305,5 +2304,19 @@
 <p class="has-line-data" data-line-start="2541" data-line-end="2542">One final note: I’ve explained the material in your supplied guide, but some of its numerical reference values and simplified forensic rules should be checked against your actual season’s official Science Olympiad rules and event materials before competition. </p>
 <p class="has-line-data" data-line-start="2543" data-line-end="2544">Pasted <a href="http://markdown.md">markdown.md</a></p>
 
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    renderMathInElement(document.getElementById("preview"), {
+      delimiters: [
+        {left: "\\[", right: "\\]", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "$$", right: "$$", display: true}
+      ],
+      throwOnError: false
+    });
+  });
+</script>
 </body>
 </html>
