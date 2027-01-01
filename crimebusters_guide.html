@@ -72,8 +72,17 @@
     width: auto;
   }
   img {
-    max-width: 100%;
+    display: block;
+    width: auto;
+    max-width: min(100%, 520px);
+    max-height: 360px;
     height: auto;
+    object-fit: contain;
+    margin: 1.25rem auto;
+    border-radius: 8px;
+  }
+  p:has(> img) {
+    margin: 1.25rem 0;
   }
   .katex-display {
     overflow-x: auto;
